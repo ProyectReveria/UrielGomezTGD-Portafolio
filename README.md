@@ -67,7 +67,7 @@ I hope that, in the near future, I can finally start sharing some of my drawing 
 
 This will include **photography, drawings, and, in the future, animation.**
 
-**Artstation:** https://www.artstation.com/rosarywhitpaint3d
+**Artstation:** https://www.artstation.com/the_rosary_paintlayer
 
 
 ## Contact
